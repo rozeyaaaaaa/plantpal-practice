@@ -13,6 +13,7 @@ const readings = [
   { name: "Pothos", moisture: 64 },
   { name: "Fern", moisture: 30 }, // This plant has enough moisture
   { name: "Peace Lily", moisture: 10 }, //This plant needs moisture
+  { name: "Aloe Vera", moisture: 45 }, //This plant is moisture enough
 ];
 
 function needsWater(list) {
